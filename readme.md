@@ -277,6 +277,7 @@ Items with :green_heart: indicate open source projects.
 - :green_heart:[KubePug](https://github.com/rikatz/kubepug) :fire::fire: - A tool to check deprecations before upgrading Kubernetes version
 - :green_heart:[Kube No Trouble](https://github.com/doitintl/kube-no-trouble) :fire::fire::fire::fire::fire: - Easily check your clusters for use of deprecated APIs
 - :green_heart:[Shell-operator](https://github.com/flant/shell-operator) :fire::fire::fire::fire: - Shell-operator is a tool for running event-driven scripts in a Kubernetes cluster.
+- :green_heart:[XiiOps Scanner](https://github.com/XiiOps/xiiops-scanner) - Read-only scanner that finds extended-support fees for old Kubernetes and database versions on AWS, Google Cloud and Azure, and shows the monthly cost of each.
 
 ## Guides, Documentations, Blogs, and Learnings
 
