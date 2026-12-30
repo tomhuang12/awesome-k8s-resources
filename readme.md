@@ -261,6 +261,7 @@ Items with :green_heart: indicate open source projects.
 - :green_heart:[MongoDB Community Kubernetes Operator](https://github.com/mongodb/mongodb-kubernetes-operator) :fire::fire: - This is a Kubernetes Operator which deploys MongoDB Community into Kubernetes clusters.
 - :green_heart:[MySQL Operator for Kubernetes](https://github.com/mysql/mysql-operator) :fire: - The MYSQL Operator for Kubernetes is an Operator for Kubernetes managing MySQL InnoDB Cluster setups inside a Kubernetes Cluster.
 - :green_heart:[Redis Operator](https://github.com/spotahome/redis-operator) :fire::fire::fire: - Redis Operator creates/configures/manages redis-failovers atop Kubernetes.
+- :green_heart:[Filament](https://github.com/galaxy-io/filament) :fire::fire: - Filament is a data replication engine (full, incremental and change data capture) with checkpointed, resumable runs. It deploys on Kubernetes with its Helm chart and can dispatch workers as Kubernetes jobs.
 
 ### Miscellaneous
 - :green_heart:[Agones](https://github.com/googleforgames/agones) :fire::fire::fire::fire::fire: - Agones is a library for hosting, running and scaling dedicated game servers on Kubernetes.
